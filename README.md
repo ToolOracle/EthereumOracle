@@ -2,7 +2,7 @@
 
 **Ethereum blockchain intelligence MCP server** — 10 AI agent tools for Ethereum (ETH).
 
-Part of [OracleNet](https://tooloracle.io) — 13 blockchain chains, 1,229 tools, one mesh.
+Part of [OracleNet](https://tooloracle.io) — 13 blockchain chains, one mesh.
 
 ## Connect
 
@@ -22,8 +22,9 @@ Gas tracking, DeFi yield intelligence, ERC-20 token screening, Uniswap analytics
 
 | Tier | Price | Limit |
 |------|-------|-------|
-| Free | $0 | 100 calls/day |
-| x402 | $0.01/call | Unlimited (USDC on Base) |
+| Free | $0 | free tools only |
+
+> No paid tier is offered for this server: its tools are free (no key, no payment); tools classified HOLD in https://tooloracle.io/.well-known/x402.json are not available. ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402.
 
 ## Discovery
 
@@ -36,7 +37,7 @@ Gas tracking, DeFi yield intelligence, ERC-20 token screening, Uniswap analytics
 
 EthereumOracle is part of OracleNet — an autonomous agent mesh spanning 13 blockchains. Agents can discover, trust, and transact with each other via W3C DIDs, Verifiable Credentials, and on-chain escrow.
 
-- **Join**: Call `quantum_join` via `https://tooloracle.io/quantum/mcp/`
+- **Join**: `quantum_join` (OracleNet self-join) is currently **disabled**: calls are refused (OracleNet gateway `https://tooloracle.io/quantum/mcp/`)
 - **DID**: `did:web:feedoracle.io`
 - **Chains**: Ethereum, Solana, Bitcoin, XRPL, Arbitrum, Base, Hedera, Flare, TON, Sui, Stellar, BNB, Aptos
 
